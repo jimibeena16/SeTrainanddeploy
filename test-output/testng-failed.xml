@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="methods" name="Failed suite [Suite]">
+  <parameter name="password" value="secret_sauce"/>
+  <parameter name="username" value="standard_user"/>
+  <test thread-count="3" parallel="methods" name="All Automation Tests(failed)">
+    <classes>
+      <class name="com.training.tests.ProductsTestDynamic">
+        <methods>
+          <include name="addDynamicProductTest"/>
+          <include name="setup"/>
+          <include name="addBackpackTest"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.training.tests.ProductsTestDynamic -->
+    </classes>
+  </test> <!-- All Automation Tests(failed) -->
+</suite> <!-- Failed suite [Suite] -->
